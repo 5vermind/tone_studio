@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { HomePage } from "@/pages/home";
+import { HomePage } from "@/view/home";
 
 export const metadata: Metadata = {
   title: "말투 변환기 | 반말·업무용·공지·보고·소개팅·썸 톤 즉시 변환",
